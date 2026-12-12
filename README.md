@@ -1,6 +1,6 @@
 # Flan - EPUB Reader
 
-A powerful browser extension for reading EPUB books directly in your browser with a beautiful library management system.
+Flanreader short for Flan EPUB reader is powerful browser extension for reading EPUB books directly in your browser with a beautiful library management system.
 
 ## Features
 
@@ -133,6 +133,6 @@ Both paths end by opening the extension reader with:
 
 ## Resources
 
-- [Contributing to Epubespiar](CONTRIBUTING.md) and reader development guides
+- [Contributing to Flanreader](CONTRIBUTING.md) and reader development guides
 - [Keyboard shortcuts](docs/keyboard-shortcuts.md)
 - [Reader themes](docs/THEMES.md)
